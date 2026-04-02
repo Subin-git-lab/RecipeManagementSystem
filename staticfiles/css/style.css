@@ -1,0 +1,27 @@
+body {
+    background-color: grey;
+
+}
+
+.navbar {
+    background-color: #111111  !important;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+}
+
+.main-container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background-color: #12123a;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(232, 93, 93, 0.3);
+    border: 1px solid #e85d5d;
+}
